@@ -1,3 +1,0 @@
-# Aastha-Yadav
-
-Hi there
